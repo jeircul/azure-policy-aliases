@@ -5,7 +5,7 @@
 
 📅 The data is periodically fetched using `Get-AzPolicyAlias` command provided as part of the Az Module.
 
-✨ **Total Providers**: 334 | 📦 **Resource Types**: 6153
+✨ **Total Providers**: 336 | 📦 **Resource Types**: 6187
 
 ---
 ## 🔷 GitHub.Network
@@ -321,6 +321,7 @@
 - [Microsoft.Cache/redis/patchSchedules](aliases/Microsoft.Cache/redis-patchSchedules.md)
 - [Microsoft.Cache/redis/accessPolicies](aliases/Microsoft.Cache/redis-accessPolicies.md)
 - [Microsoft.Cache/redis/accessPolicyAssignments](aliases/Microsoft.Cache/redis-accessPolicyAssignments.md)
+- [Microsoft.Cache/redisEnterprise/databases/accessPolicyAssignments](aliases/Microsoft.Cache/redisEnterprise-databases-accessPolicyAssignments.md)
 
 ## 🔷 Microsoft.Capacity
 
@@ -420,16 +421,17 @@
 - [Microsoft.Compute/virtualMachineScaleSets/virtualMachines](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines.md)
 - [Microsoft.Compute/virtualMachineScaleSets/virtualMachines/extensions](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines-extensions.md)
 - [Microsoft.Compute/virtualMachines/runCommands](aliases/Microsoft.Compute/virtualMachines-runCommands.md)
+- [Microsoft.Compute/virtualMachineScaleSets/virtualMachines/runCommands](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines-runCommands.md)
 - [Microsoft.Compute/restorePointCollections](aliases/Microsoft.Compute/restorePointCollections.md)
 - [Microsoft.Compute/restorePointCollections/restorePoints](aliases/Microsoft.Compute/restorePointCollections-restorePoints.md)
 - [Microsoft.Compute/proximityPlacementGroups](aliases/Microsoft.Compute/proximityPlacementGroups.md)
 - [Microsoft.Compute/sshPublicKeys](aliases/Microsoft.Compute/sshPublicKeys.md)
 - [Microsoft.Compute/capacityReservationGroups](aliases/Microsoft.Compute/capacityReservationGroups.md)
 - [Microsoft.Compute/capacityReservationGroups/capacityReservations](aliases/Microsoft.Compute/capacityReservationGroups-capacityReservations.md)
+- [Microsoft.Compute/interconnectBlocks](aliases/Microsoft.Compute/interconnectBlocks.md)
 - [Microsoft.Compute/images](aliases/Microsoft.Compute/images.md)
 - [Microsoft.Compute/hostGroups](aliases/Microsoft.Compute/hostGroups.md)
 - [Microsoft.Compute/hostGroups/hosts](aliases/Microsoft.Compute/hostGroups-hosts.md)
-- [Microsoft.Compute/virtualMachineScaleSets/virtualMachines/runCommands](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines-runCommands.md)
 - [Microsoft.Compute/diskAccesses/privateEndpointConnections](aliases/Microsoft.Compute/diskAccesses-privateEndpointConnections.md)
 
 ## 🔷 Microsoft.ConnectedVMwarevSphere
@@ -513,11 +515,6 @@
 - [Microsoft.CostManagement/Exports](aliases/Microsoft.CostManagement/Exports.md)
 - [Microsoft.CostManagement/Views](aliases/Microsoft.CostManagement/Views.md)
 - [Microsoft.CostManagement/ScheduledActions](aliases/Microsoft.CostManagement/ScheduledActions.md)
-
-## 🔷 Microsoft.CustomProviders
-
-- [Microsoft.CustomProviders/resourceProviders](aliases/Microsoft.CustomProviders/resourceProviders.md)
-- [Microsoft.CustomProviders/associations](aliases/Microsoft.CustomProviders/associations.md)
 
 ## 🔷 Microsoft.Dashboard
 
@@ -676,6 +673,7 @@
 - [Microsoft.DBforPostgreSQL/flexibleServers/advancedThreatProtectionSettings](aliases/Microsoft.DBforPostgreSQL/flexibleServers-advancedThreatProtectionSettings.md)
 - [Microsoft.DBforPostgreSQL/flexibleServers/privateEndpointConnections](aliases/Microsoft.DBforPostgreSQL/flexibleServers-privateEndpointConnections.md)
 - [Microsoft.DBforPostgreSQL/flexibleServers/virtualendpoints](aliases/Microsoft.DBforPostgreSQL/flexibleServers-virtualendpoints.md)
+- [Microsoft.DBforPostgreSQL/flexibleServers/dbAgents](aliases/Microsoft.DBforPostgreSQL/flexibleServers-dbAgents.md)
 
 ## 🔷 Microsoft.DesktopVirtualization
 
@@ -855,6 +853,10 @@
 - [Microsoft.DurableTask/schedulers/taskhubs](aliases/Microsoft.DurableTask/schedulers-taskhubs.md)
 - [Microsoft.DurableTask/schedulers/retentionpolicies](aliases/Microsoft.DurableTask/schedulers-retentionpolicies.md)
 - [Microsoft.DurableTask/schedulers](aliases/Microsoft.DurableTask/schedulers.md)
+- [Microsoft.DurableTask/schedulers/privateEndpointConnections](aliases/Microsoft.DurableTask/schedulers-privateEndpointConnections.md)
+- [Microsoft.DurableTask/schedulers/transparentDataEncryptions](aliases/Microsoft.DurableTask/schedulers-transparentDataEncryptions.md)
+- [Microsoft.DurableTask/schedulers/failoverInstances](aliases/Microsoft.DurableTask/schedulers-failoverInstances.md)
+- [Microsoft.DurableTask/schedulers/taskhubs/taskqueues](aliases/Microsoft.DurableTask/schedulers-taskhubs-taskqueues.md)
 
 ## 🔷 Microsoft.EdgeOrder
 
@@ -1249,6 +1251,7 @@
 - [Microsoft.Network/localNetworkGateways](aliases/Microsoft.Network/localNetworkGateways.md)
 - [Microsoft.Network/connections](aliases/Microsoft.Network/connections.md)
 - [Microsoft.Network/applicationGateways](aliases/Microsoft.Network/applicationGateways.md)
+- [Microsoft.Network/authenticationPolicies](aliases/Microsoft.Network/authenticationPolicies.md)
 - [Microsoft.Network/expressRouteCircuits](aliases/Microsoft.Network/expressRouteCircuits.md)
 - [Microsoft.Network/expressRouteCrossConnections](aliases/Microsoft.Network/expressRouteCrossConnections.md)
 - [Microsoft.Network/routeFilters](aliases/Microsoft.Network/routeFilters.md)
@@ -1259,6 +1262,7 @@
 - [Microsoft.Network/p2sVpnGateways](aliases/Microsoft.Network/p2sVpnGateways.md)
 - [Microsoft.Network/expressRouteGateways](aliases/Microsoft.Network/expressRouteGateways.md)
 - [Microsoft.Network/expressRoutePorts](aliases/Microsoft.Network/expressRoutePorts.md)
+- [Microsoft.Network/expressRouteLags](aliases/Microsoft.Network/expressRouteLags.md)
 - [Microsoft.Network/securityPartnerProviders](aliases/Microsoft.Network/securityPartnerProviders.md)
 - [Microsoft.Network/azureFirewalls](aliases/Microsoft.Network/azureFirewalls.md)
 - [Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies](aliases/Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies.md)
@@ -1302,6 +1306,7 @@
 - [Microsoft.Network/publicIPPrefixes](aliases/Microsoft.Network/publicIPPrefixes.md)
 - [Microsoft.Network/ddosCustomPolicies](aliases/Microsoft.Network/ddosCustomPolicies.md)
 - [Microsoft.Network/networkWatchers](aliases/Microsoft.Network/networkWatchers.md)
+- [Microsoft.Network/networkWatchers/connectionAnalyzers](aliases/Microsoft.Network/networkWatchers-connectionAnalyzers.md)
 - [Microsoft.Network/networkWatchers/connectionMonitors](aliases/Microsoft.Network/networkWatchers-connectionMonitors.md)
 - [Microsoft.Network/networkWatchers/flowLogs](aliases/Microsoft.Network/networkWatchers-flowLogs.md)
 - [Microsoft.Network/virtualNetworkTaps](aliases/Microsoft.Network/virtualNetworkTaps.md)
@@ -1309,6 +1314,9 @@
 - [Microsoft.Network/ddosProtectionPlans](aliases/Microsoft.Network/ddosProtectionPlans.md)
 - [Microsoft.Network/networkProfiles](aliases/Microsoft.Network/networkProfiles.md)
 - [Microsoft.Network/ipAllocations](aliases/Microsoft.Network/ipAllocations.md)
+- [Microsoft.Network/virtualNetworkAppliances](aliases/Microsoft.Network/virtualNetworkAppliances.md)
+- [Microsoft.Network/interconnectGroups](aliases/Microsoft.Network/interconnectGroups.md)
+- [Microsoft.Network/firstPartyServiceTags](aliases/Microsoft.Network/firstPartyServiceTags.md)
 - [Microsoft.Network/virtualNetworks/subnets](aliases/Microsoft.Network/virtualNetworks-subnets.md)
 - [Microsoft.Network/virtualNetworks/virtualNetworkPeerings](aliases/Microsoft.Network/virtualNetworks-virtualNetworkPeerings.md)
 - [Microsoft.Network/networkSecurityGroups/securityRules](aliases/Microsoft.Network/networkSecurityGroups-securityRules.md)
@@ -1366,6 +1374,12 @@
 - [Microsoft.Network/networkManagers/verifierWorkspaces/reachabilityAnalysisIntents](aliases/Microsoft.Network/networkManagers-verifierWorkspaces-reachabilityAnalysisIntents.md)
 - [Microsoft.Network/networkManagers/verifierWorkspaces/reachabilityAnalysisRuns](aliases/Microsoft.Network/networkManagers-verifierWorkspaces-reachabilityAnalysisRuns.md)
 - [Microsoft.Network/networkSecurityPerimeters/loggingConfigurations](aliases/Microsoft.Network/networkSecurityPerimeters-loggingConfigurations.md)
+- [Microsoft.Network/networkmanagers/ipampools/staticcidrs](aliases/Microsoft.Network/networkmanagers-ipampools-staticcidrs.md)
+- [Microsoft.Network/virtualHubs/connectionPolicies](aliases/Microsoft.Network/virtualHubs-connectionPolicies.md)
+- [Microsoft.Network/applicationSecurityGroups/addressPrefixSets](aliases/Microsoft.Network/applicationSecurityGroups-addressPrefixSets.md)
+- [Microsoft.Network/expressRouteLags/authorizations](aliases/Microsoft.Network/expressRouteLags-authorizations.md)
+- [Microsoft.Network/firewallPolicies/kubeSelectorGroups](aliases/Microsoft.Network/firewallPolicies-kubeSelectorGroups.md)
+- [Microsoft.Network/virtualNetworkAppliances/capabilities](aliases/Microsoft.Network/virtualNetworkAppliances-capabilities.md)
 
 ## 🔷 Microsoft.NetworkCloud
 
