@@ -5,7 +5,7 @@
 
 📅 The data is periodically fetched using `Get-AzPolicyAlias` command provided as part of the Az Module.
 
-✨ **Total Providers**: 335 | 📦 **Resource Types**: 6175
+✨ **Total Providers**: 336 | 📦 **Resource Types**: 6186
 
 ---
 ## 🔷 GitHub.Network
@@ -326,6 +326,7 @@
 ## 🔷 Microsoft.Capacity
 
 - [Microsoft.Capacity/resourceProviders/locations/serviceLimits](aliases/Microsoft.Capacity/resourceProviders-locations-serviceLimits.md)
+- [Microsoft.Capacity/reservationOrders](aliases/Microsoft.Capacity/reservationOrders.md)
 
 ## 🔷 Microsoft.Cdn
 
@@ -427,6 +428,7 @@
 - [Microsoft.Compute/sshPublicKeys](aliases/Microsoft.Compute/sshPublicKeys.md)
 - [Microsoft.Compute/capacityReservationGroups](aliases/Microsoft.Compute/capacityReservationGroups.md)
 - [Microsoft.Compute/capacityReservationGroups/capacityReservations](aliases/Microsoft.Compute/capacityReservationGroups-capacityReservations.md)
+- [Microsoft.Compute/interconnectBlocks](aliases/Microsoft.Compute/interconnectBlocks.md)
 - [Microsoft.Compute/images](aliases/Microsoft.Compute/images.md)
 - [Microsoft.Compute/hostGroups](aliases/Microsoft.Compute/hostGroups.md)
 - [Microsoft.Compute/hostGroups/hosts](aliases/Microsoft.Compute/hostGroups-hosts.md)
@@ -1250,6 +1252,7 @@
 - [Microsoft.Network/localNetworkGateways](aliases/Microsoft.Network/localNetworkGateways.md)
 - [Microsoft.Network/connections](aliases/Microsoft.Network/connections.md)
 - [Microsoft.Network/applicationGateways](aliases/Microsoft.Network/applicationGateways.md)
+- [Microsoft.Network/authenticationPolicies](aliases/Microsoft.Network/authenticationPolicies.md)
 - [Microsoft.Network/expressRouteCircuits](aliases/Microsoft.Network/expressRouteCircuits.md)
 - [Microsoft.Network/expressRouteCrossConnections](aliases/Microsoft.Network/expressRouteCrossConnections.md)
 - [Microsoft.Network/routeFilters](aliases/Microsoft.Network/routeFilters.md)
@@ -1260,6 +1263,7 @@
 - [Microsoft.Network/p2sVpnGateways](aliases/Microsoft.Network/p2sVpnGateways.md)
 - [Microsoft.Network/expressRouteGateways](aliases/Microsoft.Network/expressRouteGateways.md)
 - [Microsoft.Network/expressRoutePorts](aliases/Microsoft.Network/expressRoutePorts.md)
+- [Microsoft.Network/expressRouteLags](aliases/Microsoft.Network/expressRouteLags.md)
 - [Microsoft.Network/securityPartnerProviders](aliases/Microsoft.Network/securityPartnerProviders.md)
 - [Microsoft.Network/azureFirewalls](aliases/Microsoft.Network/azureFirewalls.md)
 - [Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies](aliases/Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies.md)
@@ -1303,6 +1307,7 @@
 - [Microsoft.Network/publicIPPrefixes](aliases/Microsoft.Network/publicIPPrefixes.md)
 - [Microsoft.Network/ddosCustomPolicies](aliases/Microsoft.Network/ddosCustomPolicies.md)
 - [Microsoft.Network/networkWatchers](aliases/Microsoft.Network/networkWatchers.md)
+- [Microsoft.Network/networkWatchers/connectionAnalyzers](aliases/Microsoft.Network/networkWatchers-connectionAnalyzers.md)
 - [Microsoft.Network/networkWatchers/connectionMonitors](aliases/Microsoft.Network/networkWatchers-connectionMonitors.md)
 - [Microsoft.Network/networkWatchers/flowLogs](aliases/Microsoft.Network/networkWatchers-flowLogs.md)
 - [Microsoft.Network/virtualNetworkTaps](aliases/Microsoft.Network/virtualNetworkTaps.md)
@@ -1310,6 +1315,9 @@
 - [Microsoft.Network/ddosProtectionPlans](aliases/Microsoft.Network/ddosProtectionPlans.md)
 - [Microsoft.Network/networkProfiles](aliases/Microsoft.Network/networkProfiles.md)
 - [Microsoft.Network/ipAllocations](aliases/Microsoft.Network/ipAllocations.md)
+- [Microsoft.Network/virtualNetworkAppliances](aliases/Microsoft.Network/virtualNetworkAppliances.md)
+- [Microsoft.Network/interconnectGroups](aliases/Microsoft.Network/interconnectGroups.md)
+- [Microsoft.Network/firstPartyServiceTags](aliases/Microsoft.Network/firstPartyServiceTags.md)
 - [Microsoft.Network/virtualNetworks/subnets](aliases/Microsoft.Network/virtualNetworks-subnets.md)
 - [Microsoft.Network/virtualNetworks/virtualNetworkPeerings](aliases/Microsoft.Network/virtualNetworks-virtualNetworkPeerings.md)
 - [Microsoft.Network/networkSecurityGroups/securityRules](aliases/Microsoft.Network/networkSecurityGroups-securityRules.md)
@@ -1367,6 +1375,12 @@
 - [Microsoft.Network/networkManagers/verifierWorkspaces/reachabilityAnalysisIntents](aliases/Microsoft.Network/networkManagers-verifierWorkspaces-reachabilityAnalysisIntents.md)
 - [Microsoft.Network/networkManagers/verifierWorkspaces/reachabilityAnalysisRuns](aliases/Microsoft.Network/networkManagers-verifierWorkspaces-reachabilityAnalysisRuns.md)
 - [Microsoft.Network/networkSecurityPerimeters/loggingConfigurations](aliases/Microsoft.Network/networkSecurityPerimeters-loggingConfigurations.md)
+- [Microsoft.Network/networkmanagers/ipampools/staticcidrs](aliases/Microsoft.Network/networkmanagers-ipampools-staticcidrs.md)
+- [Microsoft.Network/virtualHubs/connectionPolicies](aliases/Microsoft.Network/virtualHubs-connectionPolicies.md)
+- [Microsoft.Network/applicationSecurityGroups/addressPrefixSets](aliases/Microsoft.Network/applicationSecurityGroups-addressPrefixSets.md)
+- [Microsoft.Network/expressRouteLags/authorizations](aliases/Microsoft.Network/expressRouteLags-authorizations.md)
+- [Microsoft.Network/firewallPolicies/kubeSelectorGroups](aliases/Microsoft.Network/firewallPolicies-kubeSelectorGroups.md)
+- [Microsoft.Network/virtualNetworkAppliances/capabilities](aliases/Microsoft.Network/virtualNetworkAppliances-capabilities.md)
 
 ## 🔷 Microsoft.NetworkCloud
 
