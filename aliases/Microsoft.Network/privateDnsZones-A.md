@@ -39,6 +39,3 @@
 | `properties.txtRecords` | `Microsoft.Network/privateDnsZones/A/txtRecords` |
 | `properties.txtRecords[*].value` | `Microsoft.Network/privateDnsZones/A/txtRecords[*].value` |
 | `properties.txtRecords[*].value[*]` | `Microsoft.Network/privateDnsZones/A/txtRecords[*].value[*]` |
-| `properties.trafficManagementProfile` | `Microsoft.Network/privateDnsZones/A/trafficManagementProfile` |
-| `properties.trafficManagementProfile.id` | `Microsoft.Network/privateDnsZones/A/trafficManagementProfile.id` |
-| `properties.provisioningState` | `Microsoft.Network/privateDnsZones/A/provisioningState` |
