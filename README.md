@@ -5,7 +5,7 @@
 
 📅 The data is periodically fetched using `Get-AzPolicyAlias` command provided as part of the Az Module.
 
-✨ **Total Providers**: 336 | 📦 **Resource Types**: 6188
+✨ **Total Providers**: 336 | 📦 **Resource Types**: 6191
 
 ---
 ## 🔷 GitHub.Network
@@ -366,6 +366,7 @@
 
 - [Microsoft.CognitiveServices/accounts](aliases/Microsoft.CognitiveServices/accounts.md)
 - [Microsoft.CognitiveServices/accounts/projects](aliases/Microsoft.CognitiveServices/accounts-projects.md)
+- [Microsoft.CognitiveServices/accounts/costControls](aliases/Microsoft.CognitiveServices/accounts-costControls.md)
 - [Microsoft.CognitiveServices/accounts/projects/capabilityhosts](aliases/Microsoft.CognitiveServices/accounts-projects-capabilityhosts.md)
 - [Microsoft.CognitiveServices/accounts/capabilityhosts](aliases/Microsoft.CognitiveServices/accounts-capabilityhosts.md)
 - [Microsoft.CognitiveServices/accounts/connections](aliases/Microsoft.CognitiveServices/accounts-connections.md)
@@ -388,7 +389,6 @@
 - [Microsoft.CognitiveServices/accounts/managedComputeDeployments](aliases/Microsoft.CognitiveServices/accounts-managedComputeDeployments.md)
 - [Microsoft.CognitiveServices/accounts/managedNetworks/outboundRules](aliases/Microsoft.CognitiveServices/accounts-managedNetworks-outboundRules.md)
 - [Microsoft.CognitiveServices/accounts/adapterDeployments](aliases/Microsoft.CognitiveServices/accounts-adapterDeployments.md)
-- [Microsoft.CognitiveServices/accounts/costControls](aliases/Microsoft.CognitiveServices/accounts-costControls.md)
 - [Microsoft.CognitiveServices/accounts/raiBindings](aliases/Microsoft.CognitiveServices/accounts-raiBindings.md)
 - [Microsoft.CognitiveServices/accounts/raiRegos](aliases/Microsoft.CognitiveServices/accounts-raiRegos.md)
 
