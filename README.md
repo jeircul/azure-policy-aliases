@@ -5,7 +5,7 @@
 
 📅 The data is periodically fetched using `Get-AzPolicyAlias` command provided as part of the Az Module.
 
-✨ **Total Providers**: 336 | 📦 **Resource Types**: 6203
+✨ **Total Providers**: 335 | 📦 **Resource Types**: 6199
 
 ---
 ## 🔷 GitHub.Network
