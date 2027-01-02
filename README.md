@@ -5,7 +5,7 @@
 
 📅 The data is periodically fetched using `Get-AzPolicyAlias` command provided as part of the Az Module.
 
-✨ **Total Providers**: 336 | 📦 **Resource Types**: 6206
+✨ **Total Providers**: 336 | 📦 **Resource Types**: 6204
 
 ---
 ## 🔷 GitHub.Network
@@ -424,7 +424,6 @@
 - [Microsoft.Compute/virtualMachineScaleSets/virtualMachines](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines.md)
 - [Microsoft.Compute/virtualMachineScaleSets/virtualMachines/extensions](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines-extensions.md)
 - [Microsoft.Compute/virtualMachines/runCommands](aliases/Microsoft.Compute/virtualMachines-runCommands.md)
-- [Microsoft.Compute/virtualMachineScaleSets/virtualMachines/runCommands](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines-runCommands.md)
 - [Microsoft.Compute/restorePointCollections](aliases/Microsoft.Compute/restorePointCollections.md)
 - [Microsoft.Compute/restorePointCollections/restorePoints](aliases/Microsoft.Compute/restorePointCollections-restorePoints.md)
 - [Microsoft.Compute/proximityPlacementGroups](aliases/Microsoft.Compute/proximityPlacementGroups.md)
@@ -434,6 +433,7 @@
 - [Microsoft.Compute/images](aliases/Microsoft.Compute/images.md)
 - [Microsoft.Compute/hostGroups](aliases/Microsoft.Compute/hostGroups.md)
 - [Microsoft.Compute/hostGroups/hosts](aliases/Microsoft.Compute/hostGroups-hosts.md)
+- [Microsoft.Compute/virtualMachineScaleSets/virtualMachines/runCommands](aliases/Microsoft.Compute/virtualMachineScaleSets-virtualMachines-runCommands.md)
 - [Microsoft.Compute/diskAccesses/privateEndpointConnections](aliases/Microsoft.Compute/diskAccesses-privateEndpointConnections.md)
 
 ## 🔷 Microsoft.ConnectedVMwarevSphere
